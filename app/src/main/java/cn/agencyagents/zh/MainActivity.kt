@@ -98,7 +98,7 @@ class MainActivity : Activity() {
         val search = EditText(this).apply {
             hint = "搜索角色名称或能力"
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             setPadding(dp(16), 0, dp(16), 0)
             background = roundedBackground(0xFFFFFFFF.toInt(), 16)
         }
@@ -239,7 +239,7 @@ class MainActivity : Activity() {
             setLineSpacing(dp(4).toFloat(), 1f)
             setPadding(dp(17), dp(17), dp(17), dp(17))
             background = roundedBackground(Color.WHITE, 18)
-            textIsSelectable = true
+            setTextIsSelectable(true)
         }
         body.addView(markdownText, LinearLayout.LayoutParams(-1, -2))
         page.addView(scroll, LinearLayout.LayoutParams(-1, 0, 1f))
