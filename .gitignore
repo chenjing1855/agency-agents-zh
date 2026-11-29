@@ -8,3 +8,6 @@ integrations/
 
 # Python 回归测试缓存
 __pycache__/
+
+# Android role assets are generated from the source directories
+scripts/generated_android_assets/
